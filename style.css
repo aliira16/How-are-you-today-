@@ -1,0 +1,35 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: gray;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  color: white;
+  text-transform: capitalize;
+}
+
+input {
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  background-color: navy;
+  border: 0;
+}
+
+.content {
+  align-content: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+p {
+  padding-left: 20px;
+}
